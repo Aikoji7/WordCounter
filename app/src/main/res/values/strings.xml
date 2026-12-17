@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Word Counter</string>
+    <string name="app_title">Word Counter</string>
+    <string name="input_hint">Enter or generate text to analyze</string>
+    <string name="btn_count">Count</string>
+    <string name="btn_generate_test">Test Sentence</string>
+
+    <string name="label_sentences">Sentences</string>
+    <string name="label_words">Words</string>
+    <string name="label_punctuation">Punctuation</string>
+    <string name="label_numbers">Numbers</string>
+    <string name="initial_count">0</string>
+
+    <string name="history_title">Calculation History</string>
+    <string name="history_legend">Format: &quot;text&quot; =&gt; sentences, words, punctuation, numbers</string>
+    <string name="history_empty">No calculations yet. Enter text and tap Count.</string>
+    <string name="history_entry_format">&quot;%1$s&quot; =&gt; %2$d, %3$d, %4$d, %5$d</string>
+
+    <string name="error_empty_input">Please enter some text before counting.</string>
+
+    <string-array name="test_sentences">
+        <item>Good morning</item>
+        <item>Hello, world! Today is 2026.</item>
+        <item>We bought 3 apples, 12 oranges, and 1.5 kg of grapes!</item>
+        <item>Is the meeting at 9:30 or 10:15? Let\'s check the schedule.</item>
+        <item>Pi is approximately 3.14159. That\'s a well-known constant!</item>
+        <item>Wait... did you really finish all 42 exercises already?!</item>
+        <item>Android apps use Java, XML layouts, and reusable helper classes.</item>
+        <item>Count 1, 2, 3! Ready or not, here we go.</item>
+    </string-array>
+</resources>
